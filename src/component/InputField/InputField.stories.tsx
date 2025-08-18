@@ -1,5 +1,6 @@
-import type { Meta, StoryObj } from "@storybook/react";
-import InputField from "./InputField"; // ✅ fixed path
+import type { Meta, StoryObj } from "@storybook/react-webpack5";
+
+import InputField from "./InputField"; 
 
 const meta: Meta<typeof InputField> = {
   title: "Components/InputField",
